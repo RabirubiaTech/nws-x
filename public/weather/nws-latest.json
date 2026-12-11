@@ -1,21 +1,5 @@
 {
-  "updated": "2026-12-10T12:45:47.603Z",
-  "count": 3,
-  "images": [
-    {
-      "file": "nws-latest-1.png",
-      "source": "https://www.weather.gov/images/sju/graphicast/2.png",
-      "modified": "2026-12-10T10:09:31.000Z"
-    },
-    {
-      "file": "nws-latest-2.png",
-      "source": "https://www.weather.gov/images/sju/graphicast/3.png",
-      "modified": "2026-12-10T09:59:44.000Z"
-    },
-    {
-      "file": "nws-latest-3.png",
-      "source": "https://www.weather.gov/images/sju/graphicast/7.png",
-      "modified": "2026-12-10T09:59:44.000Z"
-    }
-  ]
+  "updated": "2026-12-11T06:22:14.515Z",
+  "count": 0,
+  "images": []
 }
