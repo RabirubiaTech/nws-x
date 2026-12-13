@@ -1,16 +1,5 @@
 {
-  "updated": "2026-12-12T15:19:09.634Z",
-  "count": 2,
-  "images": [
-    {
-      "file": "nws-latest-1.png",
-      "source": "https://www.weather.gov/images/sju/graphicast/5.png",
-      "modified": "2026-12-12T12:56:16.000Z"
-    },
-    {
-      "file": "nws-latest-2.png",
-      "source": "https://www.weather.gov/images/sju/graphicast/7.png",
-      "modified": "2026-12-12T08:37:42.000Z"
-    }
-  ]
+  "updated": "2026-12-13T06:13:16.213Z",
+  "count": 0,
+  "images": []
 }
